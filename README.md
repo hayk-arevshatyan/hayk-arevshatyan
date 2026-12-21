@@ -56,6 +56,7 @@ I combine software engineering with an interest in UI/UX, web animations, and cl
 
 | Project | Website |
 |---|---|
+| Kayq.am | [kayq.am](https://kayq.am/) |
 | YourJob | [yourjob.am](https://yourjob.am/) |
 | First Cover | [firstcover.com](https://firstcover.com/) |
 | Bluser | [bluser.ru](https://bluser.ru/) |
@@ -98,7 +99,7 @@ I combine software engineering with an interest in UI/UX, web animations, and cl
 
 ## Personal Portfolio
 
-**[Visit kayq.am →](https://kayq.am)**
+**[Visit haykarevshatyan.freedev.app →](https://haykarevshatyan.freedev.app/)**
 
 ---
 
