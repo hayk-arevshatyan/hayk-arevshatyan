@@ -1,113 +1,110 @@
-# 👋 Hi, I'm Hayk Arevshatyan
+# Hayk Arevshatyan
 
-### Full-Stack Web Developer · Software Engineer · Creative Problem Solver
+### Full-Stack Web Developer | Software Engineer
 
-\<p align="left">   \<img src="[https://komarev.com/ghpvc/?username=hayk-arevshatyan&label=PROFILE%20VIEWS&color=3450FF&style=flat-square](https://komarev.com/ghpvc/?username=hayk-arevshatyan\&label=PROFILE%20VIEWS\&color=3450FF\&style=flat-square)" alt="Profile Views" /> \</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=hayk-arevshatyan&color=3450FF&style=flat-square)](https://github.com/hayk-arevshatyan)
 
-I am a **Full-Stack Developer** passionate about engineering modern, scalable, and visually engaging web applications.
+I am a Full-Stack Developer focused on building modern web applications, scalable backend systems, and interactive user interfaces.
 
-My work combines backend development, frontend engineering, database architecture, and interactive UI animations. I enjoy transforming complex ideas into functional digital products with attention to performance, usability, and design.
-
-- 💻 Building modern web applications and custom software solutions.
-- ⚙️ Developing backend systems, APIs, and database-driven applications.
-- 🎨 Creating interactive interfaces and advanced web animations.
-- 🚀 Continuously exploring new technologies and improving my engineering skills.
+I combine software engineering with an interest in UI/UX, web animations, and clean architecture to create functional and visually engaging digital experiences.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Frontend Development
+**Frontend Development**
 
-\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge\&logo=jquery\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" /> \</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Backend Development & Programming Languages
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge\&logo=codeigniter\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white](https://img.shields.io/badge/Symfony-000000?style=for-the-badge\&logo=symfony\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/OpenCart-2AC2EF?style=for-the-badge&logo=opencart&logoColor=white](https://img.shields.io/badge/OpenCart-2AC2EF?style=for-the-badge\&logo=opencart\&logoColor=white)" />
-\</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![OpenCart](https://img.shields.io/badge/OpenCart-2AC2EF?style=flat-square&logo=opencart&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)" />
-\</p>
+**Programming Languages**
 
-### Databases
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 
-\<p>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge\&logo=mariadb\&logoColor=white)" /> \</p>
+**Databases**
 
-### Development Tools & AI
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PhpStorm-000000?style=for-the-badge&logo=phpstorm&logoColor=white](https://img.shields.io/badge/PhpStorm-000000?style=for-the-badge\&logo=phpstorm\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Claude-](https://img.shields.io/badge/Claude-) D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-\</p>
+**Development Tools & AI**
 
----
-
-## 🚀 Selected Projects
-
-A selection of websites and digital projects I have contributed to.
-
-| Project         | Website                                        |
-| :-------------- | :--------------------------------------------- |
-| **YourJob**     | [yourjob.am](https://yourjob.am/)              |
-| **First Cover** | [firstcover.com](https://firstcover.com/)      |
-| **Bluser**      | [bluser.ru](https://bluser.ru/)                |
-| **CEPFA**       | [cepfa.am](https://cepfa.am/)                  |
-| **Studio Shoo** | [studioshoo.com](https://studioshoo.com/)      |
-| **Edgar Print** | [edgarprint.am](https://www.edgarprint.am/am/) |
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PhpStorm](https://img.shields.io/badge/PhpStorm-000000?style=flat-square&logo=phpstorm&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## Selected Projects
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=hayk-arevshatyan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=hayk-arevshatyan\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hayk-arevshatyan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hayk-arevshatyan\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
-\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=hayk-arevshatyan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=hayk-arevshatyan\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
----
-
-## 🎯 Beyond Coding
-
-- 🎨 **Design & Creativity** — Interested in modern interfaces, visual identity, and motion design.
-- ⚡ **Animations** — Exploring ways to make digital experiences more interactive and engaging.
-- 🎮 **Gaming** — Enjoy gaming and creative storytelling.
-- 📚 **Continuous Learning** — Always exploring new technologies, programming concepts, and development approaches.
+| Project | Website |
+|---|---|
+| YourJob | [yourjob.am](https://yourjob.am/) |
+| First Cover | [firstcover.com](https://firstcover.com/) |
+| Bluser | [bluser.ru](https://bluser.ru/) |
+| CEPFA | [cepfa.am](https://cepfa.am/) |
+| Studio Shoo | [studioshoo.com](https://studioshoo.com/) |
+| Edgar Print | [edgarprint.am](https://www.edgarprint.am/am/) |
 
 ---
 
-## 🤝 Let's Connect
+## GitHub Statistics
 
-I'm always open to interesting projects, professional connections, and opportunities to collaborate.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hayk-arevshatyan&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hayk-arevshatyan&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</p>
 
-\<p>   \<a href="mailto\:haykarevshatyan64\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/hayk-arevshatyan/](https://www.linkedin.com/in/hayk-arevshatyan/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/hayk-arevshatyan](https://github.com/hayk-arevshatyan)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
----
-
-## 🌐 Personal Portfolio
-
-\<p align="center">   \<a href="[https://kayq.am](https://kayq.am)">     \<img src="[https://kayq.am/favicon.ico](https://kayq.am/favicon.ico)" width="70" alt="Portfolio Logo" />   \</a> \</p>
-
-\<p align="center">   \*\*Explore my work, skills, and projects.\*\* \</p>
-
-\<p align="center">   \<a href="[https://kayq.am](https://kayq.am)">     \<img src="[https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-3450FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-3450FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hayk-arevshatyan&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Great software is built where engineering meets creativity."\</i>
-\</p>
+## Beyond Development
 
-\<p align="center">
-&#x20; \*\*Designed & Developed by Hayk Arevshatyan\*\*
-\</p>
+- UI/UX Design and visual creativity
+- Interactive interfaces and web animations
+- Gaming and creative storytelling
+- Continuous learning and software engineering
+
+---
+
+## Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:haykarevshatyan64@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hayk-arevshatyan/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hayk-arevshatyan)
+
+---
+
+## Personal Portfolio
+
+**[Visit kayq.am →](https://kayq.am)**
+
+---
+
+<p align="center">
+  <i>Engineering ideas into digital experiences.</i>
+</p>
+
+<p align="center">
+  <b>Hayk Arevshatyan</b>
+</p>
