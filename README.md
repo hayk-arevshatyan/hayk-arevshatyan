@@ -62,6 +62,7 @@ I combine software engineering with an interest in UI/UX, web animations, and cl
 | CEPFA | [cepfa.am](https://cepfa.am/) |
 | Studio Shoo | [studioshoo.com](https://studioshoo.com/) |
 | Edgar Print | [edgarprint.am](https://www.edgarprint.am/am/) |
+| Avtokar.am | [avtokar.am](https://avtokar.am/) |
 
 ---
 
